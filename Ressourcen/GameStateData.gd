@@ -1,11 +1,11 @@
 extends Resource
 class_name GameStateData
 
-var parent:GameStateData = null
+@export var parent:GameStateData = null
 var children:Array[GameStateData] = [] 
 
 var state_name = ""
-var state_turn = 0
+@export var state_turn = 0
 var commentary = ""
 
 var field_effects:Array[FieldEffectData] = []
@@ -77,3 +77,15 @@ func iterate_field() -> void:
 			field_effects.remove_at(index)
 	
 	state_turn += 1
+
+func get_subturn() -> int:
+	var counter = 0
+	var compare_state = self.duplicate()
+	if parent:
+		while compare_state.state_turn == compare_state.parent.state_turn:
+			counter += 1
+			if compare_state.parent.parent:
+				compare_state = compare_state.parent
+			else:
+				break
+	return counter

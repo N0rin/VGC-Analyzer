@@ -151,6 +151,7 @@ func load_gamestate(tree_path: Array[int]) -> void:
 		$Interface/Board/Title/TurnDisplay.modulate = Color("green")
 		
 	$Interface/Board/Title/TurnDisplay/Label2.text = str(active_game_state.state_turn)
+	$Interface/Board/Title/TurnDisplay/Label4.text = str(active_game_state.get_subturn())
 	$Interface/Board/Commentary.text = active_game_state.commentary
 	$Interface/Board/InputUpper.set_input(active_game_state.selected_upper_moves, active_game_state.selected_upper_targets)
 	$Interface/Board/InputLower.set_input(active_game_state.selected_lower_moves, active_game_state.selected_lower_targets)
