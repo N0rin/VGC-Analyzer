@@ -162,27 +162,6 @@ func get_pokemon_set_from_species(name: String) -> Array[PokemonData]:
 	
 	return list
 
-func get_format(value : int) -> String:
-	match (value):
-		1:
-			return "Reg A"
-		2:
-			return "Reg B"
-		3:
-			return "Reg C"
-		4:
-			return "Reg D"
-		5:
-			return "Reg E"
-		6:
-			return "Reg F"
-		7:
-			return "Reg G"
-		8:
-			return "Reg H"
-	
-	return "All"
-
 func get_pokemon_data() -> PokemonData:
 	var data = PokemonData.new()
 	data.species = find_by_name(pokemon_list, pokemon_selector.selected)
@@ -301,7 +280,7 @@ func set_pokemon_data(pokemon_data: PokemonData):
 	set_selector.set_item_metadata(1, pokemon_data)
 	var id = 2
 	for pokemon_set in get_pokemon_set_from_species(pokemon_data.species.name):
-		set_selector.add_item(get_format(pokemon_set.format) +" - "+ pokemon_set.name, id)
+		set_selector.add_item(pokemon_set.format +" - "+ pokemon_set.name, id)
 		set_selector.set_item_metadata(id, pokemon_set)
 		id += 1
 	set_selector.select(1)
@@ -506,6 +485,6 @@ func _on_species_item_selected(name):
 	
 	var id = 1
 	for pokemon_set in get_pokemon_set_from_species(name):
-		set_selector.add_item(get_format(pokemon_set.format) +" - "+ pokemon_set.name, id)
+		set_selector.add_item(pokemon_set.format +" - "+ pokemon_set.name, id)
 		set_selector.set_item_metadata(id, pokemon_set)
 		id += 1

@@ -6,10 +6,12 @@
 
 [sub_resource type="Resource" id="Resource_p28wv"]
 script = ExtResource("1_ntdag")
+state_turn = 0
 
 [resource]
 script = ExtResource("1_ged0d")
 version = 1
+format = "M-C"
 upper_team = Array[ExtResource("2_o2570")]([])
 lower_team = Array[ExtResource("2_o2570")]([])
 game_state_data = SubResource("Resource_p28wv")

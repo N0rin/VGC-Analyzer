@@ -18,6 +18,7 @@ func save_data(path:String, game_data:GameData):
 	
 	var data = {
 		"version" = SAVE_VERSION,
+		"format" = game_data.format,
 		"upper_team" = [poke_dic(game_data.upper_team[0]), poke_dic(game_data.upper_team[1]), poke_dic(game_data.upper_team[2]),
 			poke_dic(game_data.upper_team[3]), poke_dic(game_data.upper_team[4]), poke_dic(game_data.upper_team[5])],
 		"lower_team" = [poke_dic(game_data.lower_team[0]), poke_dic(game_data.lower_team[1]), poke_dic(game_data.lower_team[2]), 
@@ -140,6 +141,7 @@ func poke_states_dic(pokestates: Array[PokemonState]):
 func read_data(data: Dictionary):
 	var game_data = GameData.new()
 	game_data.version = data["version"]
+	game_data.format = data["format"]
 	game_data.upper_team = read_pokedata(data["upper_team"])
 	game_data.lower_team = read_pokedata(data["lower_team"])
 	game_data.game_state_data = read_gamestate_data(data["gamestate_data"])
@@ -233,3 +235,19 @@ func read_team_states(poke_state_data: Array):
 		pokestates.append(pokestate)
 	
 	return pokestates
+
+func get_save_format(path: String):
+	if FileAccess.file_exists(SAVE_GAME_BASE_PATH + path):
+		var file = FileAccess.open(SAVE_GAME_BASE_PATH + path, FileAccess.READ)
+		if file == null:
+			print(FileAccess.get_open_error())
+			return
+		
+		var content = file.get_as_text()
+		file.close
+		
+		var data = JSON.parse_string(content)
+		if data == null:
+			printerr("Cannont parse %s as a json_string: (%s)" % [SAVE_GAME_BASE_PATH + path, content])
+		
+		return data["format"]

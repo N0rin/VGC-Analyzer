@@ -43,6 +43,7 @@ layout_mode = 2
 layout_mode = 2
 
 [node name="Control" type="Control" parent="MarginContainer/VBoxContainer/Top"]
+visible = false
 custom_minimum_size = Vector2(250, 0)
 layout_mode = 2
 
@@ -55,6 +56,7 @@ text = "Meta Calcs"
 horizontal_alignment = 1
 
 [node name="OptionButton" type="OptionButton" parent="MarginContainer/VBoxContainer/Top"]
+visible = false
 custom_minimum_size = Vector2(250, 40)
 layout_mode = 2
 size_flags_horizontal = 8
@@ -94,6 +96,7 @@ layout_mode = 2
 layout_mode = 2
 
 [node name="Terastalize" type="Button" parent="MarginContainer/VBoxContainer/CoreUI/Left/Extras"]
+visible = false
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 8

@@ -42,14 +42,22 @@ func set_edit_names() -> void:
 		lower_team_names.append(pokemon.species.name)
 	
 	
-	upper_edit.get_node("Slot1").set_menue(0, upper_team_names)
-	upper_edit.get_node("Slot2").set_menue(1, upper_team_names)
-	upper_edit.get_node("Slot3").set_menue(2, upper_team_names)
-	upper_edit.get_node("Slot4").set_menue(3, upper_team_names)
-	lower_edit.get_node("Slot5").set_menue(0, lower_team_names)
-	lower_edit.get_node("Slot6").set_menue(1, lower_team_names)
-	lower_edit.get_node("Slot7").set_menue(2, lower_team_names)
-	lower_edit.get_node("Slot8").set_menue(3, lower_team_names)
+	upper_edit.get_node("Slot1").set_menue(0, upper_team_names, get_mon_data(0,true).get_hp_value())
+	upper_edit.get_node("Slot2").set_menue(1, upper_team_names, get_mon_data(1,true).get_hp_value())
+	upper_edit.get_node("Slot3").set_menue(2, upper_team_names, get_mon_data(3,true).get_hp_value())
+	upper_edit.get_node("Slot4").set_menue(3, upper_team_names, get_mon_data(4,true).get_hp_value())
+	lower_edit.get_node("Slot5").set_menue(0, lower_team_names, get_mon_data(0,false).get_hp_value())
+	lower_edit.get_node("Slot6").set_menue(1, lower_team_names, get_mon_data(1,false).get_hp_value())
+	lower_edit.get_node("Slot7").set_menue(2, lower_team_names, get_mon_data(2,false).get_hp_value())
+	lower_edit.get_node("Slot8").set_menue(3, lower_team_names, get_mon_data(3,false).get_hp_value())
+
+func get_mon_data(position: int, is_upper_team:bool) -> PokemonData:
+	var pokemon_data: PokemonData
+	if is_upper_team:
+		pokemon_data = battle_data.upper_team[active_game_state.upper_team_lineup[position]]
+	else:
+		pokemon_data = battle_data.lower_team[active_game_state.lower_team_lineup[position]]
+	return pokemon_data
 
 func set_data_right_side():
 	$"Interface/Right Menu/UpperTeamEdit/Slot1".set_state(get_pokemon_state(0,true))
@@ -294,3 +302,12 @@ func _on_input_upper_action_selected() -> void:
 
 func _on_input_upper_target_selected() -> void:
 	active_game_state.selected_upper_targets = $Interface/Board/InputUpper.get_selected_targets()
+
+
+func clear() -> void:
+	$Interface/LeftMenu/Filename.text = ""
+	battle_data = null
+	active_game_state = null
+
+func _on_go_back_pressed() -> void:
+	hide()

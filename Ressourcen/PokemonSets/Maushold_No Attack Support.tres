@@ -1,18 +1,18 @@
-[gd_resource type="Resource" script_class="PokemonData" load_steps=9 format=3]
+[gd_resource type="Resource" script_class="PokemonData" load_steps=9 format=3 uid="uid://bgn647fax376l"]
 
-[ext_resource type="Resource" path="res://Ressourcen/Abilities/Friend_Guard.tres" id="1_thh0m"]
-[ext_resource type="Resource" path="res://Ressourcen/Items/Chople_Berry.tres" id="2_j586a"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Helping_Hand.tres" id="3_n63vg"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Taunt.tres" id="4_18pmj"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Follow_Me.tres" id="5_bulif"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Protect.tres" id="6_0ajj8"]
+[ext_resource type="Resource" uid="uid://bq1owdg7gucfk" path="res://Ressourcen/Abilities/Friend_Guard.tres" id="1_thh0m"]
+[ext_resource type="Resource" uid="uid://3alvcvu8pi5w" path="res://Ressourcen/Items/Chople_Berry.tres" id="2_j586a"]
+[ext_resource type="Resource" uid="uid://nc26vpv0spb0" path="res://Ressourcen/Moves/Helping_Hand.tres" id="3_n63vg"]
+[ext_resource type="Resource" uid="uid://x4h1hw8dqqn" path="res://Ressourcen/Moves/Taunt.tres" id="4_18pmj"]
+[ext_resource type="Resource" uid="uid://c2c8228ef3ni2" path="res://Ressourcen/Moves/Follow_Me.tres" id="5_bulif"]
+[ext_resource type="Resource" uid="uid://brureoauqfwed" path="res://Ressourcen/Moves/Protect.tres" id="6_0ajj8"]
 [ext_resource type="Script" path="res://Ressourcen/PokemonData.gd" id="7_vlt3h"]
-[ext_resource type="Resource" path="res://Ressourcen/Species/0925_Maushold.tres" id="8_50aky"]
+[ext_resource type="Resource" uid="uid://c882xrf2d655t" path="res://Ressourcen/Species/0925_Maushold.tres" id="8_50aky"]
 
 [resource]
 script = ExtResource("7_vlt3h")
 name = "No Attack Support"
-format = 0
+format = "M-B"
 species = ExtResource("8_50aky")
 ability = ExtResource("1_thh0m")
 item = ExtResource("2_j586a")

@@ -1,18 +1,18 @@
-[gd_resource type="Resource" script_class="PokemonData" load_steps=9 format=3]
+[gd_resource type="Resource" script_class="PokemonData" load_steps=9 format=3 uid="uid://c46bwis8knmey"]
 
-[ext_resource type="Resource" path="res://Ressourcen/Abilities/Levitate.tres" id="1_f85v1"]
-[ext_resource type="Resource" path="res://Ressourcen/Items/Choice_Scarf.tres" id="2_chffp"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Dark_Pulse.tres" id="3_cn1nt"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Draco_Meteor.tres" id="4_s484f"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Snarl.tres" id="5_ynnci"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/U-Turn.tres" id="6_uoofl"]
+[ext_resource type="Resource" uid="uid://rxtdo5dpq0gm" path="res://Ressourcen/Abilities/Levitate.tres" id="1_f85v1"]
+[ext_resource type="Resource" uid="uid://dcgm5k0l4uc4w" path="res://Ressourcen/Items/Choice_Scarf.tres" id="2_chffp"]
+[ext_resource type="Resource" uid="uid://dcwew0edrvp0g" path="res://Ressourcen/Moves/Dark_Pulse.tres" id="3_cn1nt"]
+[ext_resource type="Resource" uid="uid://ccye8wvx7kl4m" path="res://Ressourcen/Moves/Draco_Meteor.tres" id="4_s484f"]
+[ext_resource type="Resource" uid="uid://ckfku6sgb3w3b" path="res://Ressourcen/Moves/Snarl.tres" id="5_ynnci"]
+[ext_resource type="Resource" uid="uid://bwt01uc6aw6n0" path="res://Ressourcen/Moves/U-Turn.tres" id="6_uoofl"]
 [ext_resource type="Script" path="res://Ressourcen/PokemonData.gd" id="7_rbb1q"]
-[ext_resource type="Resource" path="res://Ressourcen/Species/0635_Hydreigon.tres" id="8_urfds"]
+[ext_resource type="Resource" uid="uid://bxaipra75jtby" path="res://Ressourcen/Species/0635_Hydreigon.tres" id="8_urfds"]
 
 [resource]
 script = ExtResource("7_rbb1q")
 name = "Scarf Attacker"
-format = 0
+format = "M-B"
 species = ExtResource("8_urfds")
 ability = ExtResource("1_f85v1")
 item = ExtResource("2_chffp")

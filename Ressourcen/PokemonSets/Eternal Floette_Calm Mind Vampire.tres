@@ -1,18 +1,18 @@
-[gd_resource type="Resource" script_class="PokemonData" load_steps=9 format=3]
+[gd_resource type="Resource" script_class="PokemonData" load_steps=9 format=3 uid="uid://bfx6itn10wy1w"]
 
-[ext_resource type="Resource" path="res://Ressourcen/Abilities/Flower_Veil.tres" id="1_6regi"]
-[ext_resource type="Resource" path="res://Ressourcen/Items/No_Item.tres" id="2_ysp1w"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Moonblast.tres" id="3_4n21b"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Draining_Kiss.tres" id="4_wlngv"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Calm_Mind.tres" id="5_qlwc1"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Protect.tres" id="6_y1sbd"]
+[ext_resource type="Resource" uid="uid://cc5hmm4sv0em6" path="res://Ressourcen/Abilities/Flower_Veil.tres" id="1_6regi"]
+[ext_resource type="Resource" uid="uid://c0uect4csmi5c" path="res://Ressourcen/Items/No_Item.tres" id="2_ysp1w"]
+[ext_resource type="Resource" uid="uid://j72gn7ut26tf" path="res://Ressourcen/Moves/Moonblast.tres" id="3_4n21b"]
+[ext_resource type="Resource" uid="uid://c5dbv3shayjwb" path="res://Ressourcen/Moves/Draining_Kiss.tres" id="4_wlngv"]
+[ext_resource type="Resource" uid="uid://ccoixqly8ipap" path="res://Ressourcen/Moves/Calm_Mind.tres" id="5_qlwc1"]
+[ext_resource type="Resource" uid="uid://brureoauqfwed" path="res://Ressourcen/Moves/Protect.tres" id="6_y1sbd"]
 [ext_resource type="Script" path="res://Ressourcen/PokemonData.gd" id="7_jy38y"]
-[ext_resource type="Resource" path="res://Ressourcen/Species/0670_FloetteEternal.tres" id="8_phxed"]
+[ext_resource type="Resource" uid="uid://b7645n7u3l2j7" path="res://Ressourcen/Species/0670_FloetteEternal.tres" id="8_phxed"]
 
 [resource]
 script = ExtResource("7_jy38y")
 name = "Calm Mind Vampire"
-format = 0
+format = "M-D"
 species = ExtResource("8_phxed")
 ability = ExtResource("1_6regi")
 item = ExtResource("2_ysp1w")

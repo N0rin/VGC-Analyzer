@@ -1,18 +1,18 @@
-[gd_resource type="Resource" script_class="PokemonData" load_steps=9 format=3]
+[gd_resource type="Resource" script_class="PokemonData" load_steps=9 format=3 uid="uid://daueq0tda031r"]
 
-[ext_resource type="Resource" path="res://Ressourcen/Abilities/Rain_Dish.tres" id="1_tw8wx"]
-[ext_resource type="Resource" path="res://Ressourcen/Items/No_Item.tres" id="2_jk6rd"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Water_Spout.tres" id="3_xptr2"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Dark_Pulse.tres" id="4_ki4b4"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Shell_Smash.tres" id="5_argvi"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Protect.tres" id="6_7f3lk"]
+[ext_resource type="Resource" uid="uid://7sswfkt2j3w8" path="res://Ressourcen/Abilities/Rain_Dish.tres" id="1_tw8wx"]
+[ext_resource type="Resource" uid="uid://c0uect4csmi5c" path="res://Ressourcen/Items/No_Item.tres" id="2_jk6rd"]
+[ext_resource type="Resource" uid="uid://b8o465imptrnn" path="res://Ressourcen/Moves/Water_Spout.tres" id="3_xptr2"]
+[ext_resource type="Resource" uid="uid://dcwew0edrvp0g" path="res://Ressourcen/Moves/Dark_Pulse.tres" id="4_ki4b4"]
+[ext_resource type="Resource" uid="uid://7c5d587uybj7" path="res://Ressourcen/Moves/Shell_Smash.tres" id="5_argvi"]
+[ext_resource type="Resource" uid="uid://brureoauqfwed" path="res://Ressourcen/Moves/Protect.tres" id="6_7f3lk"]
 [ext_resource type="Script" path="res://Ressourcen/PokemonData.gd" id="7_mvqc3"]
-[ext_resource type="Resource" path="res://Ressourcen/Species/0009_Blastoise.tres" id="8_hdp0x"]
+[ext_resource type="Resource" uid="uid://dxn6453ypiabe" path="res://Ressourcen/Species/0009_Blastoise.tres" id="8_hdp0x"]
 
 [resource]
 script = ExtResource("7_mvqc3")
 name = "Attacker"
-format = 0
+format = "M-B"
 species = ExtResource("8_hdp0x")
 ability = ExtResource("1_tw8wx")
 item = ExtResource("2_jk6rd")

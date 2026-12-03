@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="PokemonData" load_steps=6 format=3]
+[gd_resource type="Resource" script_class="PokemonData" load_steps=6 format=3 uid="uid://h8e6503muobj"]
 
-[ext_resource type="Resource" path="res://Ressourcen/Abilities/Tough_Claws.tres" id="1_p3qut"]
-[ext_resource type="Resource" path="res://Ressourcen/Items/No_Item.tres" id="2_qttct"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Acrobatics.tres" id="3_gqlb8"]
+[ext_resource type="Resource" uid="uid://tyn36rjtsk63" path="res://Ressourcen/Abilities/Tough_Claws.tres" id="1_p3qut"]
+[ext_resource type="Resource" uid="uid://c0uect4csmi5c" path="res://Ressourcen/Items/No_Item.tres" id="2_qttct"]
+[ext_resource type="Resource" uid="uid://1kmpohhbinei" path="res://Ressourcen/Moves/Acrobatics.tres" id="3_gqlb8"]
 [ext_resource type="Script" path="res://Ressourcen/PokemonData.gd" id="4_pmkd0"]
-[ext_resource type="Resource" path="res://Ressourcen/Species/0006_CharizardMegaX.tres" id="5_2mu0i"]
+[ext_resource type="Resource" uid="uid://dgspaej51u8cd" path="res://Ressourcen/Species/0006_CharizardMegaX.tres" id="5_2mu0i"]
 
 [resource]
 script = ExtResource("4_pmkd0")
 name = "tst"
-format = 0
+format = "M-B"
 species = ExtResource("5_2mu0i")
 ability = ExtResource("1_p3qut")
 item = ExtResource("2_qttct")

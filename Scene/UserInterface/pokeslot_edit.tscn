@@ -28,8 +28,28 @@ text = "HP"
 layout_mode = 2
 value = 100.0
 
-[node name="CheckBox" type="CheckBox" parent="ActiveSetters/HBoxContainer"]
+[node name="Label5" type="Label" parent="ActiveSetters/HBoxContainer"]
 layout_mode = 2
+text = "%"
+
+[node name="Label2" type="Label" parent="ActiveSetters/HBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "("
+
+[node name="RealValue" type="SpinBox" parent="ActiveSetters/HBoxContainer"]
+layout_mode = 2
+value = 100.0
+alignment = 2
+
+[node name="Label3" type="Label" parent="ActiveSetters/HBoxContainer"]
+layout_mode = 2
+text = "/ 182"
+
+[node name="Label4" type="Label" parent="ActiveSetters/HBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = ")"
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="ActiveSetters"]
 layout_mode = 2
@@ -62,14 +82,26 @@ popup/item_5/id = 5
 popup/item_6/text = "None"
 popup/item_6/id = 6
 
+[node name="CheckBox" type="CheckBox" parent="ActiveSetters/HBoxContainer2"]
+layout_mode = 2
+
 [node name="TextEdit" type="TextEdit" parent="ActiveSetters"]
 custom_minimum_size = Vector2(0, 90)
 layout_mode = 2
 placeholder_text = "Commentary"
 
+[node name="SpinBoxTimer" type="Timer" parent="."]
+wait_time = 0.1
+
+[node name="RealValueTimer" type="Timer" parent="."]
+wait_time = 0.1
+
 [connection signal="item_selected" from="OptionButton" to="." method="_on_option_button_item_selected"]
-[connection signal="value_changed" from="ActiveSetters/HBoxContainer/SpinBox" to="." method="_on_spin_box_value_changed"]
-[connection signal="toggled" from="ActiveSetters/HBoxContainer/CheckBox" to="." method="_on_check_box_toggled"]
+[connection signal="gui_input" from="ActiveSetters/HBoxContainer/SpinBox" to="." method="_on_spin_box_gui_input"]
+[connection signal="gui_input" from="ActiveSetters/HBoxContainer/RealValue" to="." method="_on_real_value_gui_input"]
 [connection signal="item_selected" from="ActiveSetters/HBoxContainer2/OptionButton" to="." method="_on_option_status_button_item_selected"]
+[connection signal="toggled" from="ActiveSetters/HBoxContainer2/CheckBox" to="." method="_on_check_box_toggled"]
 [connection signal="focus_exited" from="ActiveSetters/TextEdit" to="." method="_on_text_edit_focus_exited"]
 [connection signal="text_changed" from="ActiveSetters/TextEdit" to="." method="_on_text_edit_text_changed"]
+[connection signal="timeout" from="SpinBoxTimer" to="." method="_on_spin_box_timer_timeout"]
+[connection signal="timeout" from="RealValueTimer" to="." method="_on_real_value_timer_timeout"]

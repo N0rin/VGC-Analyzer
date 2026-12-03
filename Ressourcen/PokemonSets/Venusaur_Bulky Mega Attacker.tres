@@ -1,18 +1,18 @@
-[gd_resource type="Resource" script_class="PokemonData" load_steps=9 format=3]
+[gd_resource type="Resource" script_class="PokemonData" load_steps=9 format=3 uid="uid://dvdrr0t7b5bww"]
 
-[ext_resource type="Resource" path="res://Ressourcen/Abilities/Chlorophyl.tres" id="1_8cglc"]
-[ext_resource type="Resource" path="res://Ressourcen/Items/No_Item.tres" id="2_ktgo2"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Protect.tres" id="3_tb20n"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Giga_Drain.tres" id="4_lfj6w"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Sludge_Bomb.tres" id="5_8ks6u"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Earth_Power.tres" id="6_i3sv3"]
+[ext_resource type="Resource" uid="uid://boiy12hj12168" path="res://Ressourcen/Abilities/Chlorophyl.tres" id="1_8cglc"]
+[ext_resource type="Resource" uid="uid://c0uect4csmi5c" path="res://Ressourcen/Items/No_Item.tres" id="2_ktgo2"]
+[ext_resource type="Resource" uid="uid://brureoauqfwed" path="res://Ressourcen/Moves/Protect.tres" id="3_tb20n"]
+[ext_resource type="Resource" uid="uid://br7vr7lm2trhd" path="res://Ressourcen/Moves/Giga_Drain.tres" id="4_lfj6w"]
+[ext_resource type="Resource" uid="uid://b7w0ikitbq2lw" path="res://Ressourcen/Moves/Sludge_Bomb.tres" id="5_8ks6u"]
+[ext_resource type="Resource" uid="uid://cwwohcmclsgx" path="res://Ressourcen/Moves/Earth_Power.tres" id="6_i3sv3"]
 [ext_resource type="Script" path="res://Ressourcen/PokemonData.gd" id="7_86aj2"]
-[ext_resource type="Resource" path="res://Ressourcen/Species/0003_Venusaur.tres" id="8_tor0b"]
+[ext_resource type="Resource" uid="uid://iebsbuokxn4e" path="res://Ressourcen/Species/0003_Venusaur.tres" id="8_tor0b"]
 
 [resource]
 script = ExtResource("7_86aj2")
 name = "Bulky Mega Attacker"
-format = 0
+format = "M-B"
 species = ExtResource("8_tor0b")
 ability = ExtResource("1_8cglc")
 item = ExtResource("2_ktgo2")

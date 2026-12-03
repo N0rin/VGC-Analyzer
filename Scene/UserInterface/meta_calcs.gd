@@ -15,10 +15,16 @@ var is_left_attacker = true
 
 
 #Loading
-func startup():
+func startup(format: String):
 	set_edit.load_saved_pokemon_data()
 	load_into_list(pokemon_list, "Species")
 	load_into_list(pokemon_set_list, "PokemonSets")
+	
+	var filtered_set_list : Array[PokemonData]
+	for pokemon_set in pokemon_set_list:
+		if pokemon_set.format == format:
+			filtered_set_list.append(pokemon_set)
+	pokemon_set_list = filtered_set_list
 	
 	update_right_set_selection()
 	show()
@@ -46,8 +52,8 @@ func update_move_calcs(only_strongest = true):
 	var test_pokemon = Pokemon.new()
 	test_pokemon.state = PokemonState.new()
 	test_pokemon.data = set_edit.get_pokemon_data()
-	if $MarginContainer/VBoxContainer/CoreUI/Left/Extras/Terastalize.button_pressed:
-		test_pokemon.state.terracrystalized = true
+	#if $MarginContainer/VBoxContainer/CoreUI/Left/Extras/Terastalize.button_pressed:
+		#test_pokemon.state.terracrystalized = true
 	var context = AttackContext.new()
 	
 	var move_calc_list: Array[MoveCalcItem]

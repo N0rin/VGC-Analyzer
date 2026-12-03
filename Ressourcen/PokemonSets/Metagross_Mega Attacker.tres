@@ -1,18 +1,18 @@
-[gd_resource type="Resource" script_class="PokemonData" load_steps=9 format=3]
+[gd_resource type="Resource" script_class="PokemonData" load_steps=9 format=3 uid="uid://dwkuaonidgar6"]
 
-[ext_resource type="Resource" path="res://Ressourcen/Abilities/Clear_Body.tres" id="1_ugixi"]
-[ext_resource type="Resource" path="res://Ressourcen/Items/Metagrossite.tres" id="2_rfoqs"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Iron_Head.tres" id="3_s8mmx"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Psychic_Fangs.tres" id="4_7w4ad"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Body_Press.tres" id="4_ima5v"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Protect.tres" id="5_t6lgl"]
+[ext_resource type="Resource" uid="uid://o72t5k27gfqo" path="res://Ressourcen/Abilities/Clear_Body.tres" id="1_ugixi"]
+[ext_resource type="Resource" uid="uid://ddcgglurtfaqe" path="res://Ressourcen/Items/Metagrossite.tres" id="2_rfoqs"]
+[ext_resource type="Resource" uid="uid://c5ye1w737vmn6" path="res://Ressourcen/Moves/Iron_Head.tres" id="3_s8mmx"]
+[ext_resource type="Resource" uid="uid://cdow2kk3jxtco" path="res://Ressourcen/Moves/Psychic_Fangs.tres" id="4_7w4ad"]
+[ext_resource type="Resource" uid="uid://dcqyowf0lwhvx" path="res://Ressourcen/Moves/Body_Press.tres" id="4_ima5v"]
+[ext_resource type="Resource" uid="uid://brureoauqfwed" path="res://Ressourcen/Moves/Protect.tres" id="5_t6lgl"]
 [ext_resource type="Script" path="res://Ressourcen/PokemonData.gd" id="6_7nbna"]
-[ext_resource type="Resource" path="res://Ressourcen/Species/0376_Metagross.tres" id="7_hknab"]
+[ext_resource type="Resource" uid="uid://bvxqd0wdwec3t" path="res://Ressourcen/Species/0376_Metagross.tres" id="7_hknab"]
 
 [resource]
 script = ExtResource("6_7nbna")
 name = "Mega Attacker"
-format = 0
+format = "M-B"
 species = ExtResource("7_hknab")
 ability = ExtResource("1_ugixi")
 item = ExtResource("2_rfoqs")

@@ -57,13 +57,42 @@ theme_override_constants/margin_bottom = 30
 layout_mode = 2
 theme_override_constants/separation = 25
 
-[node name="Label" type="Label" parent="Main/MarginContainer/VBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Main/MarginContainer/VBoxContainer"]
 layout_mode = 2
+
+[node name="Control" type="Control" parent="Main/MarginContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(149, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Main/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
 size_flags_vertical = 0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 30
 text = "VGC Support Tool"
 horizontal_alignment = 1
+
+[node name="FormatSelection" type="HBoxContainer" parent="Main/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Main/MarginContainer/VBoxContainer/HBoxContainer/FormatSelection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+text = "Format: "
+
+[node name="OptionButton" type="OptionButton" parent="Main/MarginContainer/VBoxContainer/HBoxContainer/FormatSelection"]
+layout_mode = 2
+selected = 0
+item_count = 4
+popup/item_0/text = "M-D"
+popup/item_1/text = "M-C"
+popup/item_1/id = 1
+popup/item_2/text = "M-B"
+popup/item_2/id = 2
+popup/item_3/text = "M-A"
+popup/item_3/id = 3
 
 [node name="Control2" type="Control" parent="Main/MarginContainer/VBoxContainer"]
 custom_minimum_size = Vector2(0, 30)
@@ -162,6 +191,7 @@ layout_mode = 1
 visible = false
 layout_mode = 1
 
+[connection signal="item_selected" from="Main/MarginContainer/VBoxContainer/HBoxContainer/FormatSelection/OptionButton" to="." method="_on_option_button_item_selected"]
 [connection signal="pressed" from="Main/MarginContainer/VBoxContainer/ButtonAnalyzer" to="." method="_on_button_analyzer_pressed"]
 [connection signal="pressed" from="Main/MarginContainer/VBoxContainer/ButtonCalculations" to="." method="_on_button_calculations_pressed"]
 [connection signal="pressed" from="Main/MarginContainer/VBoxContainer/ButtonMetasets" to="." method="_on_button_metasets_pressed"]

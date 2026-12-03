@@ -37,3 +37,7 @@ func _on_team_selector_item_selected(name: String) -> void:
 
 func get_team() -> TeamData:
 	return selected_team
+
+func clear() -> void:
+	selected_team = null
+	$TeamSelector.select("")

@@ -10,9 +10,11 @@ func startup() -> void:
 
 func _on_back_pressed():
 	hide()
+	clear()
 
 func _on_continue_pressed():
-	emit_signal("continue_to_board", team1, team2) 
+	emit_signal("continue_to_board", team1, team2)
+	clear()
 
 func _on_team_select_team_selected(team: TeamData) -> void:
 	team1 = team
@@ -23,3 +25,7 @@ func _on_team_select_2_team_selected(team: TeamData) -> void:
 	team2 = team
 	if team1:
 		$MarginContainer/VBoxContainer/HBoxContainer/Continue.disabled = false
+
+func clear() -> void:
+	$MarginContainer/VBoxContainer/VSplitContainer/HSplitContainer/Team1/TeamSelect.clear()
+	$MarginContainer/VBoxContainer/VSplitContainer/HSplitContainer/Team2/TeamSelect2.clear()

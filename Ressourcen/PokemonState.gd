@@ -2,7 +2,7 @@ extends Resource
 class_name PokemonState
 
 @export var health = 100
-@export var damage_received = 0
+@export var damage_received = -1
 @export var condition = ""
 @export var terracrystalized = false
 @export var combat_data = ""

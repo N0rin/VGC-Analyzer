@@ -12,15 +12,16 @@ var file_list: Array
 var loaded_save: GameData
 var save_name: String
 
-func startup() -> void:
+func startup(format: String) -> void:
 	DirAccess.open(SAVE_GAME_BASE_PATH)
 	var file_list = DirAccess.get_files_at(SAVE_GAME_BASE_PATH)
 	
 	for filename in file_list:
-		var load_analysis_item: LoadAnalysisItem = load_analysis_item_scene.instantiate()
-		load_selection.add_child(load_analysis_item)
-		load_analysis_item.set_filename(filename)
-		load_analysis_item.chosen_file.connect(_on_file_chosen)
+		if saveloader.get_save_format(filename) == format:
+			var load_analysis_item: LoadAnalysisItem = load_analysis_item_scene.instantiate()
+			load_selection.add_child(load_analysis_item)
+			load_analysis_item.set_filename(filename)
+			load_analysis_item.chosen_file.connect(_on_file_chosen)
 
 	show()
 
@@ -43,13 +44,19 @@ func _on_file_chosen(filename: String):
 		counter += 1
 	
 
+func clear() -> void:
+	file_list.clear()
+	for child in $MarginContainer/VBoxContainer/HBoxContainer/ScrollContainer/VBoxContainer.get_children():
+		child.queue_free()
+	
 
 func _on_back_pressed() -> void:
-	file_list.clear()
+	clear()
 	hide()
 
 
 func _on_load_pressed() -> void:
+	clear()
 	emit_signal("load_battle_data", loaded_save, save_name)
 	hide()
 	

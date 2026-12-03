@@ -2,7 +2,7 @@ extends Resource
 class_name PokemonData
 
 @export var name : String = "new Set"
-@export_enum("All", "Reg M-A", "Reg M-B") var format = "All"
+@export_enum("M-D", "M-C", "M-B", "M-A") var format: String = GameEnums.CURRENT_FORMAT
 
 @export var species : Species
 @export var ability : Ability

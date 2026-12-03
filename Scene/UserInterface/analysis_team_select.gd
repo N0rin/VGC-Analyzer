@@ -21,3 +21,9 @@ func set_team(team: TeamData) -> void:
 		$"IconContainer".get_children()[i].set_sprite(sprite_x,sprite_y,sprite_source)
 	
 	emit_signal("team_selected", team)
+
+func clear() -> void:
+	$TextEdit.clear()
+	$TeamSelect.clear()
+	for child in $IconContainer.get_children():
+		child.clear()

@@ -91,15 +91,15 @@ func get_attacker_training(context: AttackContext) -> String:
 	match(get_used_attack_stat(context)):
 		"Defense":
 			stat = "Def"
-			text = str(data.def_evs)
+			text = str(data.def_stat)
 			iv = data.def_ivs
 		"Attack":
 			stat = "Atk"
-			text = str(data.atk_evs)
+			text = str(data.atk_stat)
 			iv = data.atk_ivs
 		"Special Attack":
 			stat = "SpA"
-			text = str(data.spa_evs)
+			text = str(data.spa_stat)
 			iv = data.spa_ivs
 	
 	if data.increased_stat == stat:
@@ -287,11 +287,11 @@ func get_defender_training(context: AttackContext) -> String:
 	match(get_used_defense_stat(context)):
 		"Defense":
 			stat = "Def"
-			defense = str(data.def_evs)
+			defense = str(data.def_stat)
 			iv = data.def_ivs
 		"Special Defense":
 			stat = "SpD"
-			defense = str(data.spd_evs)
+			defense = str(data.spd_stat)
 			iv = data.spd_ivs
 	
 	if data.increased_stat == stat:
@@ -302,7 +302,7 @@ func get_defender_training(context: AttackContext) -> String:
 	if iv != 31:
 		defense = defense + " " + str(iv) + "IV"
 	
-	var hp = str(data.hp_evs)
+	var hp = str(data.hp_stat)
 	
 	if data.hp_ivs != 31:
 		hp = "%s %sIV" % [hp, data.hp_ivs]

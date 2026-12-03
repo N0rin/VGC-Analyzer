@@ -1,5 +1,7 @@
 extends Control
 
+var format = "M-D"
+
 func _on_button_analyzer_pressed():
 	$Main.hide()
 	$Analyzer.show()
@@ -31,7 +33,7 @@ func _on_analyzer_continue_to_board(team1, team2) -> void:
 	
 
 func _on_calculations_to_meta() -> void:
-	$Calculations/MetaCalcs.startup()
+	$Calculations/MetaCalcs.startup(format)
 
 func _on_calculations_to_overview() -> void:
 	$Calculations/CalcOverview.startup()
@@ -50,7 +52,7 @@ func _on_calculations_to_matchup() -> void:
 
 
 func _on_analyzer_to_load_analysis() -> void:
-	$Analyzer/LoadAnalysis.startup()
+	$Analyzer/LoadAnalysis.startup(format)
 
 
 func _on_analyzer_to_new_analysis() -> void:
@@ -59,3 +61,7 @@ func _on_analyzer_to_new_analysis() -> void:
 
 func _on_load_analysis_load_battle_data(battle_data: GameData, save_name: String) -> void:
 	$Analyzer/AnalysisBoard.startup(battle_data, save_name)
+
+
+func _on_option_button_item_selected(index: int) -> void:
+	format = $Main/MarginContainer/VBoxContainer/HBoxContainer/FormatSelection/OptionButton.get_item_text(index)

@@ -1,18 +1,18 @@
-[gd_resource type="Resource" script_class="PokemonData" load_steps=9 format=3]
+[gd_resource type="Resource" script_class="PokemonData" load_steps=9 format=3 uid="uid://xoed60ttwls0"]
 
-[ext_resource type="Resource" path="res://Ressourcen/Abilities/Drizzle.tres" id="1_low3l"]
-[ext_resource type="Resource" path="res://Ressourcen/Items/Sitrus_Berry.tres" id="2_jiao3"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Hurricane.tres" id="3_souga"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Weather_Ball.tres" id="4_uua66"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Tailwind.tres" id="5_i75v5"]
-[ext_resource type="Resource" path="res://Ressourcen/Moves/Wide_Guard.tres" id="6_lml7g"]
+[ext_resource type="Resource" uid="uid://bax8amm3k186m" path="res://Ressourcen/Abilities/Drizzle.tres" id="1_low3l"]
+[ext_resource type="Resource" uid="uid://b1c0rlgugw668" path="res://Ressourcen/Items/Sitrus_Berry.tres" id="2_jiao3"]
+[ext_resource type="Resource" uid="uid://lvjrgfcvptbx" path="res://Ressourcen/Moves/Hurricane.tres" id="3_souga"]
+[ext_resource type="Resource" uid="uid://do3g8322crcgs" path="res://Ressourcen/Moves/Weather_Ball.tres" id="4_uua66"]
+[ext_resource type="Resource" uid="uid://crgu5vwlkwviy" path="res://Ressourcen/Moves/Tailwind.tres" id="5_i75v5"]
+[ext_resource type="Resource" uid="uid://bw1hgw5b4hc5u" path="res://Ressourcen/Moves/Wide_Guard.tres" id="6_lml7g"]
 [ext_resource type="Script" path="res://Ressourcen/PokemonData.gd" id="7_qo153"]
-[ext_resource type="Resource" path="res://Ressourcen/Species/0279_Pelipper.tres" id="8_p6odb"]
+[ext_resource type="Resource" uid="uid://dkssojvbfbmq3" path="res://Ressourcen/Species/0279_Pelipper.tres" id="8_p6odb"]
 
 [resource]
 script = ExtResource("7_qo153")
 name = "Defensive"
-format = 0
+format = "M-B"
 species = ExtResource("8_p6odb")
 ability = ExtResource("1_low3l")
 item = ExtResource("2_jiao3")

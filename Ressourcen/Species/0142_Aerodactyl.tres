@@ -7,7 +7,7 @@
 
 [resource]
 script = ExtResource("1_mai7u")
-name = ""
+name = "Aerodactyl"
 texture_id = 4
 texture_x = 34
 texture_y = 4
